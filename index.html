@@ -13,181 +13,126 @@
       --gold-strong: #e5c56f;
       --text: #f7f2e7;
       --muted: #c8c1b3;
-      --border: rgba(202,164,74,.3 );
-      --radius-xl: 28px;
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --shadow: 0 28px 70px rgba(0,0,0,.6), 0 12px 34px rgba(202,164,74,.15);
+      --border: rgba(202,164,74,.3);
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
     body {
       min-height: 100vh;
       display: grid;
       place-items: center;
-      padding: 20px;
+      padding: 16px;
       background: radial-gradient(circle at top, rgba(202,164,74,.15), transparent 40%), #0a0a0a;
       color: var(--text);
       font-family: 'Satoshi', Arial, sans-serif;
     }
-
     .card {
       width: min(100%, 430px);
-      min-height: 850px;
-      position: relative;
-      border-radius: var(--radius-xl);
+      background: #131629;
       border: 1px solid var(--border);
-      box-shadow: var(--shadow);
-      background: #111;
-      padding: 32px 24px;
+      border-radius: 28px;
+      box-shadow: 0 28px 70px rgba(0,0,0,.6), 0 12px 34px rgba(202,164,74,.15);
+      padding: 24px 20px;
       display: flex;
       flex-direction: column;
-      gap: 24px;
+      align-items: center;
+      gap: 14px;
       text-align: center;
     }
-
-    .brand img {
-      width: 130px; /* Logo aumentada */
-      height: auto;
-      margin-bottom: 12px;
-    }
-
-    .brand-text strong {
-      display: block;
-      font-size: 1.2rem;
-      letter-spacing: 0.1em;
-      color: #fff;
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-
-    .brand-text .slogan {
-      display: block;
-      font-size: 0.8rem;
-      letter-spacing: 0.04em;
-      color: var(--gold-strong); /* Slogan em destaque dourado */
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-
+    .brand img { width: 150px; height: auto; display: block; }
     .identity h1 {
       font-family: 'Boska', serif;
-      font-size: 2.4rem;
+      font-size: 2rem;
       color: #fff;
-      margin-top: 10px;
+      line-height: 1.1;
     }
-
-    .role {
-      font-size: 1.1rem;
-      color: var(--gold);
+    .role { font-size: 1rem; color: var(--gold); font-weight: 600; margin-top: 6px; }
+    .impact-phrase {
+      font-size: 1rem;
+      line-height: 1.45;
+      color: #ffffff;
       font-weight: 600;
-      margin-bottom: 10px;
-    }
-
-    .cta-grid {
-      display: grid;
-      gap: 12px;
       width: 100%;
     }
-
-    .btn {
-      height: 54px;
+    .latin-motto {
+      text-align: center;
+      padding: 14px 10px;
+      background: #000;
+      border: 0.5px solid #ffffff;
+      border-radius: 14px;
+      width: 100%;
+    }
+    .latin-text {
+      font-family: 'Boska', Georgia, serif;
+      color: #d4af37;
+      font-size: 1.2rem;
+      font-style: italic;
+      letter-spacing: 1.5px;
+    }
+    .latin-translation { color: #bdbdbd; font-size: .9rem; letter-spacing: 1px; margin-top: 4px; }
+    .bottom-panel {
       display: flex;
       align-items: center;
-      justify-content: center;
-      gap: 12px;
-      border-radius: var(--radius-md);
-      text-decoration: none;
-      font-weight: 700;
-      transition: all 0.3s ease;
+      gap: 14px;
+      text-align: left;
     }
-
-    .btn-primary {
-      background: linear-gradient(180deg, #e7cb7c 0%, #caa44a 100%);
-      color: #17130a;
+    .qr-box { width: 96px; height: 96px; background: #fff; padding: 6px; border-radius: 10px; flex-shrink: 0; }
+    .qr-box img { width: 100%; height: 100%; display: block; }
+    .qr-copy strong { color: var(--gold); text-transform: uppercase; font-size: .75rem; letter-spacing: .1em; }
+    .qr-copy p { font-size: .85rem; color: var(--muted); }
+    .cta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      width: 270px;
+      padding-bottom: 30px;
+      max-width: 100%;
     }
-
-    .btn-secondary {
-      background: rgba(255,255,255,0.05);
-      color: #fff;
-      border: 1px solid rgba(255,255,255,0.1);
-    }
-
-.latin-motto{
-    text-align:center;
-    margin:30px 20px;
-}
-
-.latin-text{
-    color:#d4af37;
-    font-size:20px;
-    font-style:italic;
-    letter-spacing:2px;
-    margin-bottom:8px;
-}
-
-.latin-translation{
-    color:#bdbdbd;
-    font-size:18;
-    letter-spacing:1px;
-}
-
-    .impact-phrase {
-      margin: 20px 0;
-      font-size: 1.2rem;
-      line-height: 1.5;
-      color: var(--gold-strong);
-      font-weight: 600; /* Negrito extra */
-      padding: 15px;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .bottom-panel {
-      background: rgba(255,255,255,0.03);
-      padding: 20px;
-      border-radius: var(--radius-lg);
+    .btn {
+      aspect-ratio: 1 / 1;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 12px;
+      justify-content: center;
+      gap: 6px;
+      border-radius: 14px;
+      border: 1px solid #E8ECF2;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: .72rem;
+      letter-spacing: .03em;
+      background: #000;
+      color: #d4af37;
     }
-
-    .qr-box {
+    .btn i { font-size: 1.3rem; }
+    .btn { align-self: end; }
+    .qr-cell {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      align-self: end;
+    }
+    .qr-cell .qr-box { width: 78px; height: 78px; background: #fff; padding: 6px; border-radius: 10px; }
+    .qr-cell .qr-box img { width: 100%; height: 100%; display: block; }
+    .qr-hint {
+      position: absolute;
+      top: 100%;
+      margin-top: 6px;
+      left: 50%;
+      transform: translateX(-50%);
       width: 140px;
-      height: 140px;
-      background: #fff;
-      padding: 10px;
-      border-radius: 12px;
-    }
-
-    .qr-box img {
-      width: 100%;
-      height: 100%;
-    }
-
-    .qr-copy strong {
-      color: var(--gold);
-      text-transform: uppercase;
-      font-size: 0.8rem;
-      letter-spacing: 0.1em;
-    }
-
-    .qr-copy p {
-      font-size: 0.85rem;
+      font-size: .68rem;
       color: var(--muted);
+      line-height: 1.25;
+      white-space: normal;
     }
   </style>
 </head>
 <body>
   <main class="card">
     <div class="brand">
-      <img src="./assets/logo_precisao.png" alt="Logo Instituto Precisão">
-      <div class="brand-text">
-        <strong>Instituto Precisão</strong>
-        <span class="slogan">Arquitetura Estrutural do Pensamento</span>
-      </div>
+      <img src="./assets/logo_precisao.png" alt="Logo Instituto Precisão, Arquitetura Estrutural do Pensamento">
     </div>
 
     <div class="identity">
@@ -195,36 +140,24 @@
       <p class="role">Arquiteto Estrutural do Pensamento</p>
     </div>
 
+
+    <div class="latin-motto">
+      <div class="latin-text">Structura Ante Decisionem</div>
+      <div class="latin-translation">Estrutura antes da Decisão</div>
+    </div>
+
+    <div class="impact-phrase">Compreensão, discernimento e decisão.</div>
+
     <div class="cta-grid">
-      <a href="https://wa.me/5547991820229" class="btn btn-primary"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-      <a href="mailto:contato@precisaoanalitica.com.br" class="btn btn-secondary"><i class="fas fa-envelope"></i> E-mail</a>
-      <a href="https://www.linkedin.com/in/fabiosichineli" class="btn btn-secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
-      <a href="https://www.instagram.com/institutoprecisao" class="btn btn-secondary"><i class="fab fa-instagram"></i> Instagram</a>
-      <a href="https://precisaoanalitica.com.br" class="btn btn-secondary"><i class="fas fa-globe"></i> Site</a>
-    </div>
-    
-<div class="latin-motto">
-    <div class="latin-text">
-        Structura Ante Intellectum
-    </div>
-
-    <div class="latin-translation">
-        A estrutura precede a compreensão.
-    </div>
-</div>
-    
-    <div class="impact-phrase">
-      "Estruturando compreensão, discernimento e decisão sob complexidade."
-    </div>
-
-    <div class="bottom-panel">
-      <div class="qr-box">
-        <img src="./assets/qrcode.png" alt="QR Code">
+      <a href="https://wa.me/5547991820229" class="btn"><i class="fab fa-whatsapp"></i>WhatsApp</a>
+      <a href="mailto:contato@precisaoanalitica.com.br" class="btn"><i class="fas fa-envelope"></i>E-mail</a>
+      <a href="https://www.linkedin.com/in/fabiosichineli" class="btn"><i class="fab fa-linkedin"></i>LinkedIn</a>
+      <a href="https://www.instagram.com/institutoprecisao" class="btn"><i class="fab fa-instagram"></i>Instagram</a>
+      <div class="qr-cell">
+        <div class="qr-box"><img src="./assets/qrcode.png" alt="QR Code para salvar o contato"></div>
+        <span class="qr-hint">Copie para obter o contato</span>
       </div>
-      <div class="qr-copy">
-        <strong>Acesso rápido</strong>
-        <p>Escaneie para salvar o contato</p>
-      </div>
+      <a href="https://precisaoanalitica.com.br" class="btn"><i class="fas fa-globe"></i>Site</a>
     </div>
   </main>
 </body>
